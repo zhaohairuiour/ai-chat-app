@@ -1,11 +1,11 @@
 {
-  "versionName": "3.32.109",
-  "versionCode": 463,
-  "apkUrl": "https://github.com/zhaohairuiour/ai-chat-app/releases/download/v3.32.109/ai-chat-app-v3.32.109-full-nokeys.apk",
-  "apkUrlLite": "https://github.com/zhaohairuiour/ai-chat-app/releases/download/v3.32.109/ai-chat-app-v3.32.109-lite-nokeys.apk",
-  "apkSize": 276391747,
-  "apkSizeLite": 4474542,
-  "notes": "新增设备级 API Key：登录后从后端申领，Android Keystore AES-GCM 加密保存到私有目录，后续 API/OpenClaw 使用设备 Key 鉴权；上游模型 Key 始终只留在后端环境变量。新增系统代理拦截、原生 HTTPS 申领、禁用 WebView 调试、仅信任系统 CA。",
-  "force": true,
-  "publishedAt": "2026-12-07"
+  "versionName": "3.32.113",
+  "versionCode": 467,
+  "apkUrl": "https://github.com/zhaohairuiour/ai-chat-app/releases/download/v3.32.113/ai-chat-app-v3.32.113-full-nokeys.apk",
+  "apkUrlLite": "https://github.com/zhaohairuiour/ai-chat-app/releases/download/v3.32.113/ai-chat-app-v3.32.113-lite-nokeys.apk",
+  "apkSize": 276395764,
+  "apkSizeLite": 4478559,
+  "notes": "修复邮箱验证码发送时后端不可达导致按钮卡在“发送中…”的问题；发送前检查 /api/health，界面直接显示发送成功或失败原因。",
+  "force": false,
+  "publishedAt": "2026-12-10"
 }
