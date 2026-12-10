@@ -1,11 +1,11 @@
 {
-  "versionName": "3.32.113",
-  "versionCode": 467,
-  "apkUrl": "https://github.com/zhaohairuiour/ai-chat-app/releases/download/v3.32.113/ai-chat-app-v3.32.113-full-nokeys.apk",
-  "apkUrlLite": "https://github.com/zhaohairuiour/ai-chat-app/releases/download/v3.32.113/ai-chat-app-v3.32.113-lite-nokeys.apk",
+  "versionName": "3.32.114",
+  "versionCode": 468,
+  "apkUrl": "https://github.com/zhaohairuiour/ai-chat-app/releases/download/v3.32.114/ai-chat-app-v3.32.114-full-nokeys.apk",
+  "apkUrlLite": "https://github.com/zhaohairuiour/ai-chat-app/releases/download/v3.32.114/ai-chat-app-v3.32.114-lite-nokeys.apk",
   "apkSize": 276395764,
   "apkSizeLite": 4478559,
-  "notes": "修复邮箱验证码发送时后端不可达导致按钮卡在“发送中…”的问题；发送前检查 /api/health，界面直接显示发送成功或失败原因。",
+  "notes": "修复发送验证码失败时按钮只闪一下、没有提示的问题；按钮显示“发送失败”，验证码框下保留错误原因；发信失败后允许立即重试。",
   "force": false,
   "publishedAt": "2026-12-10"
 }
